@@ -1,1 +1,1 @@
-[`진태양님` 제안한 모듈 구조](#)
+[[진태양] "모듈형 아키텍처" 또는 "모듈러 아키텍처"](https://github.com/hyunolike/ArchitecturalRunwayGuidelines/wiki/%5B%EC%A7%84%ED%83%9C%EC%96%91%5D-%22%EB%AA%A8%EB%93%88%ED%98%95-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98%22-%EB%98%90%EB%8A%94-%22%EB%AA%A8%EB%93%88%EB%9F%AC-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98%22)
